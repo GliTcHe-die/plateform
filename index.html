@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📘 منصة التمارين الدراسية</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Supabase JS -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+<body>
+
+<header>
+<h1>📘 منصة التمارين الدراسية</h1>
+</header>
+
+<section class="subjects" id="subjectsSection">
+  <div class="subject-box" onclick="selectSubject('الرياضيات')"><h2>الرياضيات</h2></div>
+  <div class="subject-box" onclick="selectSubject('الفيزياء')"><h2>الفيزياء</h2></div>
+  <div class="subject-box" onclick="selectSubject('التاريخ')"><h2>التاريخ</h2></div>
+  <!-- أضف باقي المواد -->
+</section>
+
+<div class="exercise-list" id="exerciseList">
+<h2>اختر مادة لعرض التمارين</h2>
+</div>
+
+<div class="add-exercise" id="addExerciseBox">
+<button onclick="goBack()">⬅ العودة</button>
+<h2>➕ إضافة تمرين جديد</h2>
+<label>اسم الأستاذ:</label>
+<input type="text" id="teacherName" placeholder="اكتب اسمك هنا">
+<label>نص التمرين / السلسلة:</label>
+<textarea id="exerciseText" rows="3"></textarea>
+<label>اختيار صورة (اختياري):</label>
+<input type="file" id="exerciseImage">
+<label>رمز النشر:</label>
+<input type="password" id="teacherCode">
+<button onclick="addExercise()">نشر التمرين</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
